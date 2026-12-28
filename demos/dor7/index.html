@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DOR 7® | Cairo streetwear</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231830e1'/%3E%3Cpath d='M6 7h19L14 28' fill='none' stroke='white' stroke-width='5'/%3E%3C/svg%3E"
+    />
+    <link
+      rel="preload"
+      href="assets/display.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="assets/icons.js" defer></script>
+    <script src="store.js" defer></script>
+  </head>
+  <body>
+    <div class="promo">
+      Free shipping across Egypt on orders of EGP 2,500 or more
+    </div>
+    <header>
+      <button
+        data-a="menu"
+        aria-label="Menu"
+        class="phone"
+        data-i="menu"
+      ></button>
+      <a class="logo" href="./index.html" aria-label="Dor 7 home"
+        >DOR<span>7</span><sup>®</sup></a
+      >
+      <nav>
+        <button data-a="filter:All">New in</button
+        ><button data-a="filter:Women">Women</button
+        ><button data-a="filter:Men">Men</button
+        ><button data-a="filter:Denim">Denim</button
+        ><button data-a="filter:Sale" class="sale">Sale</button>
+      </nav>
+      <div class="tools">
+        <button aria-label="Search" data-a="search" data-i="search"></button
+        ><button data-a="saved" aria-label="Wishlist">
+          <i data-i="heart"></i><b id="savedCount"></b></button
+        ><button data-a="bag" aria-label="Bag">
+          <i data-i="shopping-bag"></i><b id="count">0</b>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section class="campaign">
+        <div class="headline">
+          <div class="issue">Cairo rooftop series &nbsp; / &nbsp; Drop 01</div>
+          <h1>OFF DUTY</h1>
+          <div class="cta">
+            <button data-a="filter:Women">
+              Shop women <i data-i="arrow-up-right"></i></button
+            ><button data-a="filter:Men">
+              Shop men <i data-i="arrow-up-right"></i>
+            </button>
+          </div>
+        </div>
+        <button class="look" data-a="look">
+          <i data-i="plus"></i>Shop the look
+        </button>
+      </section>
+      <section class="catalog" id="catalog">
+        <div class="row top">
+          <h2 id="heading">New in</h2>
+          <div id="filters"></div>
+          <label class="sorting"
+            ><i data-i="sliders-horizontal"></i
+            ><select id="sort" aria-label="Sort products">
+              <option value="new">Featured</option>
+              <option value="asc">Price low to high</option>
+              <option value="desc">Price high to low</option>
+            </select></label
+          >
+        </div>
+        <div id="grid"></div>
+      </section>
+    </main>
+    <footer>
+      <div class="logo">DOR<span>7</span><sup>®</sup></div>
+      <div>
+        <button data-a="guide">Size guide</button
+        ><button data-a="shipping">Delivery & returns</button
+        ><button data-a="orders">My orders</button>
+      </div>
+      <small>Cairo, Egypt · Concept store</small>
+    </footer>
+    <dialog id="panel" aria-labelledby="dialogTitle"></dialog>
+  </body>
+</html>
