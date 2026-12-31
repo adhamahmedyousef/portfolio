@@ -135,6 +135,26 @@ window.PORTFOLIO = {
       "outcome": "The platform provides a substantial case study in connecting a web interface, persistent state, real-time events, and code execution."
     },
     {
+      "id": "volt-kit",
+      "name": "VOLT Kit Studio",
+      "category": "platform",
+      "kind": "Shopify bundle builder",
+      "image": "assets/work/volt-kit.jpg",
+      "video": "assets/work/volt-kit.mp4",
+      "url": "https://adhamahmedyousef.github.io/portfolio/demos/volt/kit/",
+      "description": "Build a custom electronics bundle and see the savings before adding it to the bag.",
+      "stack": [
+        "Shopify Liquid",
+        "JavaScript",
+        "CSS"
+      ],
+      "story": [
+        "I built a bundle picker for VOLT so shoppers can start with a preset or choose their own gear. Picking a second item unlocks 10% off and updates the total immediately.",
+        "The 39-second walkthrough shows how the bundle changes as items are added or removed, then follows the shopper into the bag. The public demo simulates checkout."
+      ],
+      "gallery": []
+    },
+    {
       "id": "ecpc-analytics",
       "story": [
         "A team preparing for the Egyptian Collegiate Programming Contest has a practical decision to make every week. Which problems are worth a whole practice session? ECPC Analytics brings past qualifiers and finals into one place so that decision can start with what teams actually faced.",

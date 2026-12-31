@@ -83,7 +83,7 @@
 
   function projectCard(p) {
     if (p.id === 'voidhub') return voidHubPreview(p);
-    const destination = p.category === 'extension' ? 'Chrome Web Store' : 'GitHub repository';
+    const destination = p.video ? 'Try the demo' : p.category === 'extension' ? 'Chrome Web Store' : 'GitHub repository';
     return `<article class="work-entry">
       ${projectImage(p)}
       <div class="work-entry-copy">
@@ -99,7 +99,7 @@
 
   function projectImage(p) {
     const images={voidhub:'assets/work/voidhub-landing-live.jpg','ecpc-analytics':'assets/ecpc-dashboard.png',leetcase:'assets/leetcase.png','local-leet':p.image,complexity:'assets/complexity-icon.png'};
-    return `<a aria-label="Explore ${e(p.name)}" class="work-image ${p.id==='complexity'?'icon-preview':''}" href="#/work/${p.id}"><img src="${images[p.id]}" alt="${e(p.name)} project preview" loading="lazy"></a>`;
+    return `<a aria-label="Explore ${e(p.name)}" class="work-image ${p.id==='complexity'?'icon-preview':''}" href="#/work/${p.id}"><img src="${images[p.id] || p.image}" alt="${e(p.name)} project preview" loading="lazy"></a>`;
   }
   function home() {
     return `<div class="content-width resume-home"><section class="resume-intro home-intro"><div><div class="eyebrow">Software engineer / Robotics student</div><h1>Eng.Adham<br>Ahmed</h1><p class="resume-lead">SWE and Student Robotics Engineer focused on web platforms, developer tools, and competitive programming.</p>${socials()}<div class="button-row">${routeLink('work','Projects','btn')}${routeLink('experience','Experience','btn btn-secondary')}${routeLink('about','About','btn btn-secondary')}${routeLink('cp','Competitive programming','btn btn-secondary')}${routeLink('teaching','Teaching','btn btn-secondary')}${cvDownloadLink()}</div></div></section></div>`;
@@ -163,10 +163,10 @@
           </section>`).join('')}
         <div class="story-body story-ending">
           ${paragraphs.map(text => `<p>${e(text)}</p>`).join('')}
-          <div class="work-actions">${external(p.url,p.id==='voidhub'?'Visit VoidHub':p.category==='extension'?'Chrome Web Store':'GitHub repository')}${p.repo && p.repo!==p.url ? external(p.repo,'Source code') : ''}${links}</div>
+          <div class="work-actions">${external(p.url,p.video?'Try the demo':p.id==='voidhub'?'Visit VoidHub':p.category==='extension'?'Chrome Web Store':'GitHub repository')}${p.repo && p.repo!==p.url ? external(p.repo,'Source code') : ''}${links}</div>
         </div>
         <aside class="story-notes" aria-label="Project details">
-          ${p.features ? '' :
+          ${p.video ? `<h2>Watch the demo &middot; 39s</h2><video controls playsinline preload="none" style="display:block;width:100%;border-radius:12px" poster="${p.image}" src="${p.video}" aria-label="VOLT bundle builder silent walkthrough"></video>` : p.features ? '' :
             `<h2>Project gallery</h2><div class="story-gallery${p.id === 'voidhub' ? ' voidhub-gallery' : ''}">${thumbnails.join('')}</div>`}
 
           ${projectLanguages(p.languages, p.languageRepository || p.repo)}
