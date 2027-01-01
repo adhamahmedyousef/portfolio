@@ -155,6 +155,38 @@ window.PORTFOLIO = {
       "gallery": []
     },
     {
+      "id": "volt",
+      "name": "VOLT",
+      "category": "platform",
+      "kind": "Shopify storefront",
+      "image": "assets/work/volt-store.jpg",
+      "video": "assets/work/volt-store.mp4",
+      "url": "https://adhamahmedyousef.github.io/portfolio/demos/volt/collections/all/",
+      "description": "Compare electronics side by side, rotate Pulse Pro in 3D and see the bag total change with each quantity.",
+      "stack": [
+        "Shopify Liquid",
+        "JavaScript",
+        "Three.js"
+      ],
+      "story": [
+        "I built VOLT to help shoppers compare products without switching between tabs. They can save a shortlist, check specs side by side and update quantities directly in the shopping bag.",
+        "For Pulse Pro, I modeled the headphones in Three.js so shoppers can rotate and zoom in on the ear cushions, metal finish and hinges. The public demo simulates checkout."
+      ],
+      "gallery": [],
+      "clips": [
+        [
+          "Store walkthrough",
+          "42",
+          "volt-store"
+        ],
+        [
+          "Pulse Pro in 3D",
+          "12.5",
+          "volt-3d"
+        ]
+      ]
+    },
+    {
       "id": "ecpc-analytics",
       "story": [
         "A team preparing for the Egyptian Collegiate Programming Contest has a practical decision to make every week. Which problems are worth a whole practice session? ECPC Analytics brings past qualifiers and finals into one place so that decision can start with what teams actually faced.",

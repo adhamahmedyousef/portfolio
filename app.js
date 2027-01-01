@@ -166,7 +166,7 @@
           <div class="work-actions">${external(p.url,p.video?'Try the demo':p.id==='voidhub'?'Visit VoidHub':p.category==='extension'?'Chrome Web Store':'GitHub repository')}${p.repo && p.repo!==p.url ? external(p.repo,'Source code') : ''}${links}</div>
         </div>
         <aside class="story-notes" aria-label="Project details">
-          ${p.video ? `<h2>Watch the demo &middot; 39s</h2><video controls playsinline preload="none" style="display:block;width:100%;border-radius:12px" poster="${p.image}" src="${p.video}" aria-label="VOLT bundle builder silent walkthrough"></video>` : p.features ? '' :
+          ${p.clips ? p.clips.map(([label,seconds,file])=>`<section style="margin-bottom:24px"><h2>${e(label)} &middot; ${seconds}s</h2><video controls playsinline preload="none" style="width:100%;display:block;border-radius:12px" poster="assets/work/${file}.jpg" src="assets/work/${file}.mp4" aria-label="${e(label)}"></video></section>`).join('') : p.video ? `<h2>Watch the demo &middot; 39s</h2><video controls playsinline preload="none" style="display:block;width:100%;border-radius:12px" poster="${p.image}" src="${p.video}" aria-label="VOLT bundle builder silent walkthrough"></video>` : p.features ? '' :
             `<h2>Project gallery</h2><div class="story-gallery${p.id === 'voidhub' ? ' voidhub-gallery' : ''}">${thumbnails.join('')}</div>`}
 
           ${projectLanguages(p.languages, p.languageRepository || p.repo)}
